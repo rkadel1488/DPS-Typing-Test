@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Prevent text selection during a live typing test */
+.no-select {
+  user-select: none;
+}
